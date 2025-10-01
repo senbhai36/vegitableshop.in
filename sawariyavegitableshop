@@ -1,0 +1,98 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FreshVeg | Fresh Vegetables Delivered Fast</title>
+<style>
+  body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222;background:#f7f7f7}
+  .hero{background:linear-gradient(90deg,#2d9cdb, #1e6fb3);color:#fff;padding:48px 16px;text-align:center}
+  .container{max-width:1000px;margin:0 auto;padding:24px}
+  .card{background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.07);padding:20px;margin:16px 0}
+  .btn{display:inline-block;background:#ff7a00;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700}
+  .features{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+  .feat{flex:1 1 220px}
+  footer{background:#222;color:#fff;padding:16px;text-align:center;margin-top:20px}
+  .download{margin-top:12px}
+  .app-links img{height:48px;margin:8px}
+  @media(max-width:700px){.features{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="container">
+    <h1>FreshVeg Delivery — Fresh सब्ज़ियाँ, सीधे आपके घर</h1>
+    <p>Daily fresh vegetables • Same-day delivery • Scheduled orders • Easy online payment</p>
+    <div style="margin-top:18px">
+      <a class="btn" href="#order">Order Now</a>
+      <a class="btn" href="#contact" style="background:#0b6b3a;margin-left:12px">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="card">
+    <h2>How it works</h2>
+    <div class="features">
+      <div class="feat">
+        <h3>1. Browse</h3>
+        <p>Choose fresh vegetables, fruits and combo packs.</p>
+      </div>
+      <div class="feat">
+        <h3>2. Schedule</h3>
+        <p>Choose delivery slot or advance booking for special orders.</p>
+      </div>
+      <div class="feat">
+        <h3>3. Pay & Track</h3>
+        <p>Pay online or COD. Track rider on map in real time.</p>
+      </div>
+      <div class="feat">
+        <h3>4. Delivered</h3>
+        <p>OTP/Photo confirmation. Rate your order & get offers.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="order">
+    <h2>Order Online — Fast & Fresh</h2>
+    <p>Click below to open our demo order page (or download the app).</p>
+    <a class="btn" href="#">Open Order Page (Demo)</a>
+    <div class="download">
+      <p>Get the App:</p>
+      <div class="app-links">
+        <img src="https://i.imgur.com/6QKQ0QF.png" alt="Play Store">
+        <img src="https://i.imgur.com/0wqYw9k.png" alt="App Store">
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Features</h2>
+    <ul>
+      <li>Advance booking & scheduled deliveries</li>
+      <li>Live rider tracking on map</li>
+      <li>Easy repeat orders & subscription packs</li>
+      <li>Coupons, referral & wallet</li>
+      <li>Admin panel to accept/cancel & assign riders</li>
+    </ul>
+  </div>
+
+  <div class="card" id="contact">
+    <h2>Contact & Promote</h2>
+    <p><strong>Phone:</strong> +91 82360 22266</p>
+    <p><strong>Email:</strong> hello@freshveg.example</p>
+    <p>Want us to build your app & website? <a href="mailto:hello@freshveg.example">Email us</a> or call.</p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    © 2025 FreshVeg • Local Veg Delivery • Built for small businesses
+  </div>
+</footer>
+
+</body>
+</html>
